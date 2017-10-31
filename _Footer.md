@@ -1,2 +1,1 @@
-Steam Friends Tagger
-[Luciano Peixoto](https://github.com/lucianopeixoto/)
+Steam Friends Tagger. From [Luciano Peixoto](https://github.com/lucianopeixoto/).
