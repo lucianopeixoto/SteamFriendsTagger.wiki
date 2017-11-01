@@ -9,4 +9,6 @@
 9. Open Steam and upload your screenshot as usual.
 10. Your screenshot should have your friend tagged.
 
+![](https://i.imgur.com/f7HtNQ0.png)
+
 * Be aware that if your screenshot was already online you can delete it manually or keep it duplicated if you want to keep likes and comments.
