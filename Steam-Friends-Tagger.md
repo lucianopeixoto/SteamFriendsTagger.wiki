@@ -6,4 +6,8 @@ For information on how to download and install, read [[this | Installation]] and
 
 If you have a question, please feel free to contact me.
 
+
+***
+
+
 Thanks to [Savv](http://steamcommunity.com/id/savv) for writing the [guide on Steam Community](http://steamcommunity.com/sharedfiles/filedetails/?id=377274349) that I've used to start the program. 
