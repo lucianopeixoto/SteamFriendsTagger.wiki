@@ -6,6 +6,7 @@ For information on how to download and install read [[this | Installation]], and
 
 If you have a question, please feel free to contact me.
 
+![](https://imgur.com/a/S195d)
 
 ***
 
